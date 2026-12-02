@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/crossref-doi-scholarly-metadata-mcp",
+  "title": "Crossref DOI & Scholarly Metadata MCP",
+  "description": "Live Crossref DOI resolution, scholarly works search, journal metadata, funder registry lookup, and funded works.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/theluckystrike/crossref-doi-scholarly-metadata-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/crossref-doi-scholarly-metadata-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://crossref-doi-scholarly-metadata-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
