@@ -3,7 +3,7 @@
   "name": "io.github.theluckystrike/crossref-doi-scholarly-metadata-mcp",
   "title": "Crossref DOI & Scholarly Metadata MCP",
   "description": "Live Crossref DOI resolution, scholarly works, journals, and Open Funder Registry metadata.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/crossref-doi-scholarly-metadata-mcp",
     "source": "github"
